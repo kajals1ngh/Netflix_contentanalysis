@@ -37,7 +37,7 @@ Python (pandas, NumPy, Matplotlib, Seaborn) in Google Colab / Jupyter.
 | Extra columns | Added `year_added`, `month_added` and `content_age` (2021 minus release year) |
 | Several countries and genres in one cell | Split into separate rows before counting, so each country and genre is counted correctly |
 
-Cleaned data: `netflix_cleaned.csv`
+Cleaned data: `Dataset/netflix_cleaned.csv`
 
 ## Key findings
 
@@ -52,26 +52,32 @@ Cleaned data: `netflix_cleaned.csv`
 
 ## Visualizations
 
-![Movies vs TV Shows](content_distribution.png)
-![Titles added per year](titles_added_per_year.png)
-![Top countries](country_analysis.png)
-![Top genres](genre_analysis.png)
-![Movie duration](movie_duration.png)
-![Ratings](ratings.png)
+![Movies vs TV Shows](Visualizations/content_distribution.png)
+![Titles added per year](Visualizations/titles_added_per_year.png)
+![Top countries](Visualizations/country_analysis.png)
+![Top genres](Visualizations/genre_analysis.png)
+![Movie duration](Visualizations/movie_duration.png)
+![Ratings](Visualizations/ratings.png)
 
-## Repository contents
+## Repository structure
 
-| File | Description |
-|---|---|
-| `Netflix_analysis.ipynb` | Python notebook with the full cleaning and analysis |
-| `netflix_titles.csv` | Original dataset |
-| `netflix_cleaned.csv` | Cleaned dataset |
-| `content_distribution.png`, `titles_added_per_year.png`, `country_analysis.png`, `genre_analysis.png`, `movie_duration.png`, `ratings.png` | Charts |
+```
+Netflix-Content-Analysis/
+├── Dataset/
+│   ├── netflix_titles.csv        (original)
+│   └── netflix_cleaned.csv       (cleaned)
+├── Python/
+│   └── Netflix_analysis.ipynb
+├── Visualizations/
+│   └── (PNG charts)
+├── SQL/                          (planned)
+└── README.md
+```
 
 ## How to run
 
-1. Download `netflix_titles.csv` from this repository.
-2. Open `Netflix_analysis.ipynb` in Google Colab or Jupyter.
+1. Download `netflix_titles.csv` from `Dataset/`.
+2. Open `Python/Netflix_analysis.ipynb` in Google Colab or Jupyter.
 3. Upload the CSV and run the cells from top to bottom.
 
 ## Limitations
