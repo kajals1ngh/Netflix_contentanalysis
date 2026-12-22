@@ -1,8 +1,5 @@
--- Netflix Content Analysis: business queries (MySQL 8.0+)
+-- Netflix Content Analysis: business queries 
 USE netflix_db;
--- Tables: titles, title_countries, title_genres
--- Link: title_countries.show_id and title_genres.show_id -> titles.show_id
--- Country and genre are stored in separate tables because one title can have several of each.
 
 -- Q1. What is the split between movies and TV shows?
 SELECT type,
