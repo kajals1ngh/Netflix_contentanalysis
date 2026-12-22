@@ -13,6 +13,8 @@ An exploratory data analysis of the Netflix Movies and TV Shows dataset (8,807 t
 ## Tools
 
 Python (pandas, NumPy, Matplotlib, Seaborn) in Google Colab / Jupyter.
+MySQL , Tableau
+
 
 ## Business questions
 
@@ -88,10 +90,20 @@ Netflix-Content-Analysis/
 - One title ("Consequences", 2014, Turkey) appears twice under different `show_id` values. It was kept, since the source treats them as separate records.
 - 170 movies run under 40 minutes (short films), and 14 titles have an added date earlier than their release year. Both were left as they are in the source.
 
-## Roadmap
+## SQL analysis
 
-- SQL analysis of the cleaned data (joins, CTEs, window functions)
-- Interactive dashboard in Tableau or Power BI
+12 business queries in `SQL/business_analysis.sql` (MySQL 8), using SELECT, GROUP BY, CASE WHEN, JOINs, CTEs and window functions. Country and genre sit in separate tables because a title can have several of each.
+
+- The United States has 2,752 movies and 938 TV shows; India has 962 movies and 84 TV shows.
+- Movies of 90-119 minutes are the largest group (3,092).
+- India's busiest year for additions was 2018 (349 titles).
+
+## Dashboard
+
+[View the interactive Tableau dashboard](PASTE-YOUR-TABLEAU-LINK)
+
+![Overview](Dashboard/netflix_dashboard_overview.png)
+![Content Intelligence](Dashboard/netflix_dashboard_intelligence.png)
 
 ## Author
 
