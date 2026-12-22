@@ -94,7 +94,7 @@ Netflix-Content-Analysis/
 
 12 business queries in `SQL/business_analysis.sql` (MySQL 8), using SELECT, GROUP BY, CASE WHEN, JOINs, CTEs and window functions. Country and genre sit in separate tables because a title can have several of each.
 
-![Top countries](SQL/SQL_q3_countries.png)
+![Top countries](SQL/SQL_q3_Countries.png)
 ![Catalogue growth](SQL/SQL_q8_growth.png)
 ![Top genres](SQL/SQL_q9_genres.png)
 
