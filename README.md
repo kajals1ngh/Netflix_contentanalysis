@@ -94,6 +94,10 @@ Netflix-Content-Analysis/
 
 12 business queries in `SQL/business_analysis.sql` (MySQL 8), using SELECT, GROUP BY, CASE WHEN, JOINs, CTEs and window functions. Country and genre sit in separate tables because a title can have several of each.
 
+![Top countries](SQL/SQL_q3_countries.png)
+![Catalogue growth](SQL/SQL_q8_growth.png)
+![Top genres](SQL/SQL_q9_genres.png)
+
 - The United States has 2,752 movies and 938 TV shows; India has 962 movies and 84 TV shows.
 - Movies of 90-119 minutes are the largest group (3,092).
 - India's busiest year for additions was 2018 (349 titles).
