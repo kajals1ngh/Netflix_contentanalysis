@@ -100,10 +100,10 @@ Netflix-Content-Analysis/
 
 ## Dashboard
 
-[View the interactive Tableau dashboard](PASTE-YOUR-TABLEAU-LINK)
+[View the interactive Tableau dashboard](https://public.tableau.com/views/NetflixContentAnalyses/Overview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-![Overview](Dashboard/netflix_dashboard_overview.png)
-![Content Intelligence](Dashboard/netflix_dashboard_intelligence.png)
+![Overview](Dashboards/netflix_dashboard_overview.png)
+![Content Intelligence](Dashboards/netflix_dashboard_intelligence.png)
 
 ## Author
 
